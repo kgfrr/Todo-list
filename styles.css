@@ -1,0 +1,46 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+body{
+    background:linear-gradient(135deg,#667eea,#764ba2);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+.container{
+    background:white;
+    width:800px;
+    padding:30px;
+    border-radius:20px;
+}
+h1{
+    text-align:center;
+    margin-bottom:20px;
+    color:#333;
+}
+.task{
+    background:white;
+    padding:12px;
+    border-radius:10px;
+    border-left:5px solid #667eea;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+
+}
+.addTask{
+    width: 200px;
+    height: 50px;
+    font-size: 20px;
+    font-weight: bolder;
+    border-radius: 30px;
+    
+}
+#taskInput{
+    width: 450px;
+    height: 40px;
+}
